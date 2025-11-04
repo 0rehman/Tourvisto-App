@@ -464,6 +464,8 @@ body {
   background-color: #fff;
 }
 
+.testing-class {}
+
 .data-table tbody tr:nth-child(odd) td {
   background: #F9FBFC !important;
   border-bottom: 1px solid #EEF9FF !important;
