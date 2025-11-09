@@ -18,10 +18,12 @@ import {
   Table,
   TableBody,
   TableCell,
+  TableFooter,
   TableHead,
   TableHeader,
   TableRow,
 } from "@/components/ui/table"
+import PaginationFooter from "../pagination-footer"
 
 interface DataTableProps<TData, TValue> {
   columns: ColumnDef<TData, TValue>[]
@@ -111,6 +113,15 @@ export function DataTable<TData, TValue>({
               </TableRow>
             )}
           </TableBody>
+          <tfoot className="bg-transparent">
+            <tr>
+              <td colSpan={columns.length} className="p-0 w-full">
+                <div className="w-full">
+                  <PaginationFooter className="w-full mt-0 px-6" />
+                </div>
+              </td>
+            </tr>
+          </tfoot>
         </Table>
       </div>
     </div>

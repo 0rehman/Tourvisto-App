@@ -1,4 +1,5 @@
 import AdminHeader from "@/components/admin-header";
+import PaginationFooter from "@/components/pagination-footer";
 import TripCard from "@/components/trip-card";
 import Wrapper from "@/components/wrapper";
 import { Routes } from "@/constant";
@@ -16,6 +17,11 @@ export default function Trips() {
       <TripCard />
       <TripCard />
       <TripCard />
+      <TripCard />
+      <TripCard />
+      <TripCard />
+      <TripCard />
     </Wrapper>
+    <PaginationFooter />
   </section>);
 }
