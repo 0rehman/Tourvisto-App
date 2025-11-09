@@ -26,7 +26,7 @@ import {
 interface DataTableProps<TData, TValue> {
   columns: ColumnDef<TData, TValue>[]
   data: TData[]
-  variant: "basic-table" | "stylish-table" | null | undefined
+  variant?: "basic-table" | "stylish-table" | null | undefined
 }
 
 export function DataTable<TData, TValue>({

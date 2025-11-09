@@ -38,7 +38,6 @@ function Table({ className, variant, ...props }: TableProps) {
   );
 }
 
-
 function TableHeader({ className, ...props }: React.ComponentProps<"thead">) {
   return (
     <thead

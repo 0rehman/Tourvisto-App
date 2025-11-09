@@ -19,8 +19,8 @@ export default function Dashboard() {
     />
     <Wrapper>
       <DashboardCard />
-      <DashboardCard negative change="-20%" />
-      <DashboardCard />
+      <DashboardCard heading="Total Trips" stat="3,210" negative change="-2%" />
+      <DashboardCard heading="Active Users Today" stat="520" change="2%" />
     </Wrapper>
     <Wrapper heading="Trips" className="sm:grid-cols-3 lg:grid-cols-4 gap-5 mb-6">
       <TripCard />

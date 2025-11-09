@@ -7,9 +7,10 @@ interface AdminHeaderProps {
   buttonText?: string;
   buttonIcon?: React.ReactNode;
   buttonRoute: string;
+  disableButton?: boolean;
 }
 
-export default function AdminHeader({ heading, helpingText, buttonText, buttonIcon = <Plus />, buttonRoute }: AdminHeaderProps) {
+export default function AdminHeader({ heading, helpingText, buttonText, buttonIcon = <Plus />, buttonRoute, disableButton = false }: AdminHeaderProps) {
   return <header className="admin-header my-[40px] w-full">
     <div className="header-wrapper flex justify-between w-full">
       <div className="text_wrap">
@@ -21,7 +22,7 @@ export default function AdminHeader({ heading, helpingText, buttonText, buttonIc
         </p>
       </div>
       <div className="button_wrap">
-        <Button asChild className="!min-w-[233px] w-full rounded-[8px] h-[44px]">
+        <Button asChild className={`!min-w-[233px] w-full rounded-[8px] h-[44px] ${disableButton && "disable-button"}`}>
           <a href={buttonRoute || "/create-trips"}>{buttonIcon}{buttonText}</a>
         </Button>
       </div>

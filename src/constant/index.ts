@@ -9,16 +9,16 @@ import { Users } from "@/types/users-table";
 
 const Routes = {
   BASE: "/",
-  Dashboard: "/dashboard",
+  DASHBOARD: "/dashboard",
   ALL_USER: "/users",
   AI_TRIPS: "/trips",
-  CREATE_AI_TRIPS: "create-trips",
+  CREATE_AI_TRIPS: "/trips/create-trips",
 };
 
 const sidebarItems = [
   {
     title: "Dashboard",
-    url: Routes.Dashboard,
+    url: Routes.DASHBOARD,
     icon: Home,
   },
   {
@@ -121,5 +121,40 @@ export const userTableData: Users[] = [
   },
 ];
 
+export const groupTypeOptions = [
+  { label: "Solo", value: "Solo" },
+  { label: "Couple", value: "Couple" },
+  { label: "Family", value: "Family" },
+  { label: "Friends", value: "Friends" },
+  { label: "Business", value: "Business" },
+];
+
+export const travelStyleOptions = [
+  { label: "Relaxed", value: "Relaxed" },
+  { label: "Adventure", value: "Adventure" },
+  { label: "Culture", value: "Culture" },
+  { label: "Luxury", value: "Luxury" },
+  { label: "Nature & Outdoors", value: "Nature & Outdoors" },
+  { label: "City Exploration", value: "City Exploration" },
+];
+
+export const interestOptions = [
+  { label: "Food & Culinary", value: "Food & Culinary" },
+  { label: "Hiking & Nature Walks", value: "Hiking & Nature Walks" },
+  { label: "Historical Sites", value: "Historical Sites" },
+  { label: "Museums & Art", value: "Museums & Art" },
+  { label: "Beaches & Water Activities", value: "Beaches & Water Activities" },
+  { label: "Nightlife & Bars", value: "Nightlife & Bars" },
+  { label: "Photography Spots", value: "Photography Spots" },
+  { label: "Shopping", value: "Shopping" },
+  { label: "Local Experiences", value: "Local Experiences" },
+];
+
+export const budgetOptions = [
+  { label: "Budget", value: "Budget" },
+  { label: "Mid-Range", value: "Mid-Range" },
+  { label: "Premium", value: "Premium" },
+  { label: "Luxury", value: "Luxury" },
+];
 
 export { sidebarItems, Routes, tagColors };

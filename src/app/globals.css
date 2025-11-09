@@ -464,8 +464,6 @@ body {
   background-color: #fff;
 }
 
-.testing-class {}
-
 .data-table tbody tr:nth-child(odd) td {
   background: #F9FBFC !important;
   border-bottom: 1px solid #EEF9FF !important;
@@ -487,4 +485,72 @@ body {
   padding: 0px;
 }
 
+.basic-table [data-slot="table-row"] {
+  border: none !important;
+}
+
 /* TABLE STYLES END */
+
+/* LABEL STYLING START */
+
+.custom-label {
+  font-weight: 400;
+  font-size: 14px;
+  line-height: 18px;
+  color: #7F7E83;
+  /* margin-bottom: 8px; */
+}
+
+/* LABEL STYLING END */
+
+.disable-button {
+  background: #256FF1;
+  opacity: 0.1;
+  border: 2px solid #ECF2EF;
+  box-shadow: 0px 1px 2px rgba(16, 24, 40, 0.05);
+  pointer-events: none;
+}
+
+/* TRIP CREATION FORM STYLES START */
+
+.form-wrapper {
+  background: #FFFFFF;
+  border: 1px solid #ECF2EF;
+  box-shadow: 0px 1px 3px rgba(16, 24, 40, 0.1), 0px 1px 2px rgba(16, 24, 40, 0.06);
+  border-radius: 12px;
+  padding: 24px;
+}
+
+/* TRIP CREATION FORM STYLES END */
+
+/* CUSTOM SELECT STYLES START */
+
+.custom-select {
+  font-weight: 400;
+  font-size: 16px;
+  line-height: 24px;
+  color: #7F7E83;
+}
+
+/* CUSTOM SELECT STYLES END */
+
+/* CUSTOM INPUT STYLES START */
+
+.custom-input {
+  padding: 12px 14px;
+  height: 48px;
+  background: #FFFFFF;
+  border: 1px solid #EBEEED;
+  box-shadow: 0px 1px 2px rgba(16, 24, 40, 0.05);
+  border-radius: 8px;
+  font-weight: 400;
+  font-size: 16px;
+  line-height: 24px;
+  color: #7F7E83;
+}
+
+/* CUSTOM INPUT STYLES END */
+
+.country-select-item .check-icon {
+  display: none;
+}
