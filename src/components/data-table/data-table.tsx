@@ -18,7 +18,6 @@ import {
   Table,
   TableBody,
   TableCell,
-  TableFooter,
   TableHead,
   TableHeader,
   TableRow,
@@ -29,12 +28,14 @@ interface DataTableProps<TData, TValue> {
   columns: ColumnDef<TData, TValue>[]
   data: TData[]
   variant?: "basic-table" | "stylish-table" | null | undefined
+  showPagination?: boolean;
 }
 
 export function DataTable<TData, TValue>({
   columns,
   data,
   variant,
+  showPagination = false,
 }: DataTableProps<TData, TValue>) {
   const [sorting, setSorting] = React.useState<SortingState>([])
   const [columnFilters, setColumnFilters] = React.useState<ColumnFiltersState>(
@@ -113,15 +114,17 @@ export function DataTable<TData, TValue>({
               </TableRow>
             )}
           </TableBody>
-          <tfoot className="bg-transparent">
-            <tr>
-              <td colSpan={columns.length} className="p-0 w-full">
-                <div className="w-full">
-                  <PaginationFooter className="w-full mt-0 px-6" />
-                </div>
-              </td>
-            </tr>
-          </tfoot>
+          {
+            showPagination && <tfoot className="bg-transparent">
+              <tr>
+                <td colSpan={columns.length} className="p-0 w-full">
+                  <div className="w-full">
+                    <PaginationFooter className="w-full mt-0 px-6" />
+                  </div>
+                </td>
+              </tr>
+            </tfoot>
+          }
         </Table>
       </div>
     </div>
